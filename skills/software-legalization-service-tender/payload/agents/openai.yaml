@@ -1,0 +1,20 @@
+version: "1.0.0"
+display_name: "软件正版化服务招投标商机搜索"
+display_name_en: "Software Legalization Service Tender Search"
+short_description: "搜索软件正版化服务招标与中标公告，区分软件任务边界、公告阶段和核验状态"
+description: "按用户主题搜索招标和中标公告，区分软件许可、开发、集成与硬件边界，不将仅软件产品、授权或硬件采购直接当目标商机，不推定兼容性、资格或正在报名。"
+default_prompt: "使用 $software-legalization-service-tender 搜索软件正版化服务招投标商机，默认合并招标和中标首页并保留原文依据。"
+examples_zh:
+  - "查近30天全国“软件正版化服务”的招标和中标公告，先给我第一页。"
+  - "查广东近30天同时涉及软件正版化和服务的公告，标明实际命中依据。"
+  - "核验我提供的软件正版化服务公告，区分授权采购、服务内容和交付要求。"
+examples_en:
+  - "Find nationwide tender and award notices for software legalization services from the last 30 days; show only the first page."
+  - "Find Guangdong notices from the last 30 days that mention software legalization and services together; state the actual evidence."
+  - "Review my software legalization services notice and distinguish license procurement, service scope, and deliverables."
+interface:
+  display_name: "软件正版化服务招投标商机搜索"
+  short_description: "搜索软件正版化服务招标与中标公告，区分软件任务边界、公告阶段和核验状态"
+  icon_small: "./assets/icon.png"
+  icon_large: "./assets/icon.svg"
+  default_prompt: "使用 $software-legalization-service-tender 搜索软件正版化服务招投标商机，默认合并招标和中标首页并保留原文依据。"
